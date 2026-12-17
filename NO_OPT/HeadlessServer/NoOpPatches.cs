@@ -40,7 +40,7 @@ internal sealed partial class HeadlessServerOptimisations
             AddTarget(targets, typeof(Turbojet), nameof(Turbojet.Animate));
             AddTarget(targets, typeof(JetNozzle.Afterburner), nameof(JetNozzle.Afterburner.Audio),
                 typeof(float), typeof(float));
-            AddTarget(targets, typeof(JetNozzle.Afterburner), nameof(JetNozzle.Afterburner.EnableAudio));
+            AddTarget(targets, typeof(JetNozzle.Afterburner), nameof(JetNozzle.Afterburner.source.enabled));
             AddTarget(targets, typeof(JetNozzle.JetParticleParameters),
                 nameof(JetNozzle.JetParticleParameters.UpdateParticles),
                 typeof(float), typeof(float), typeof(float));

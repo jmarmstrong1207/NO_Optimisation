@@ -416,7 +416,7 @@ internal sealed partial class HeadlessServerOptimisations
             __instance.launched = true;
             __instance.aircraft = __instance.part.parentUnit as Aircraft;
             __instance.player = __instance.aircraft!.Player;
-            __instance.unitName = __instance.aircraft.unitName;
+            //__instance.name = __instance.aircraft.unitName;
             __instance.ID = __instance.aircraft.persistentID;
             __instance.HQ = __instance.aircraft.NetworkHQ;
             __instance.Owner = __instance.aircraft.Owner;
